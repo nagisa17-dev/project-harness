@@ -11,7 +11,8 @@ Copy `skill/` to `.claude/skills/project-harness/` in the workspace where Claude
 case "$WORKSPACE" in /*) ;; *) echo 'WORKSPACE must be absolute' >&2; exit 1 ;; esac
 mkdir -p "$WORKSPACE/.claude/skills"
 mkdir "$WORKSPACE/.claude/skills/project-harness" || exit 1
-cp -R skill/. "$WORKSPACE/.claude/skills/project-harness/"
+cp -R skill/. "$WORKSPACE/.claude/skills/project-harness/" || exit 1
+cp LICENSE "$WORKSPACE/.claude/skills/project-harness/"
 ```
 
 Ask Claude to use `project-harness` when creating or maintaining a project. The skill creates a plan, checklist, resumable state, and lessons file. Once the project runs, it adds an operational runbook and a work log. Review generated documents before committing them.
@@ -47,3 +48,8 @@ Claude Code's [hook reference](https://code.claude.com/docs/en/hooks) describes 
 ## Verify
 
 Run `python3 -m unittest discover -s tests -v` from this repository. The tests use temporary directories and do not modify your projects.
+
+## License
+
+The skill, templates, and optional hook are available under the [MIT License](LICENSE).
+Keep the copyright and license notice with copies or substantial portions you redistribute.

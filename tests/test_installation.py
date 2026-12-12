@@ -25,6 +25,7 @@ class InstallationTests(unittest.TestCase):
             self.assertEqual(first.returncode, 0, first.stderr)
             target = Path(temporary) / ".claude/skills/project-harness/SKILL.md"
             self.assertTrue(target.exists())
+            self.assertEqual((target.parent / "LICENSE").read_bytes(), (REPO / "LICENSE").read_bytes())
             target.write_text("existing", encoding="utf-8")
             second = subprocess.run(["sh", "-c", script], cwd=REPO, env=env, capture_output=True)
             self.assertNotEqual(second.returncode, 0)
