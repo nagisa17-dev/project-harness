@@ -1,0 +1,21 @@
+# CLAUDE.md — {{PROJECT_NAME}}
+
+## 프로젝트 개요
+
+- **목적** — {{PROJECT_PURPOSE}}
+- **유형** — {{PROJECT_TYPE}}
+- **스택** — {{TECH_STACK}}
+- **완료 조건** — {{DONE_CRITERIA}}
+- **검증 명령** — {{VERIFY_COMMAND}} <!-- 코드가 동작한 뒤(Phase 2) 실제 확인된 명령으로 채운다 -->
+
+## 프로젝트 고유 규칙
+
+<!-- 이 프로젝트에 적용되는 구체적인 규칙을 쓴다. -->
+
+- {{PROJECT_SPECIFIC_RULE_1}}
+
+## 하네스 문서
+
+`docs/harness/`(MASTER_PLAN·CHECKLIST·STATE·WORKLOG 등)와 루트 `LESSONS_LEARNED.md`.
+작업 전 `LESSONS_LEARNED.md`, `docs/harness/STATE.md`, 최신 `WORKLOG.md` 항목을 읽는다.
+작업 후 상태와 다음 행동을 갱신하고, 작업 기록과 계획을 실제 코드에 맞춘다.
